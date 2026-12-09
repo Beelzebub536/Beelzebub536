@@ -9,7 +9,7 @@
 <a href="https://scholar.google.com/citations?user=blIHlycAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white"/></a>
 <a href="mailto:tahminuzzaman.nahian@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://t.me/Beelzebub_6"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-
+<img src="https://komarev.com/ghpvc/?username=Beelzebub536&label=Profile%20views&color=36bcf7&style=for-the-badge" alt="Profile views"/>
 </div>
 
 ### 🤔 About me
